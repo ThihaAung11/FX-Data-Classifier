@@ -1,0 +1,5 @@
+{
+  "_comment": "Only 3 bars -> rejected with 422 (need at least 21 for the SMA-20 / RSI-14 warm-up).",
+  "closes": [1.1033, 1.10385, 1.10522],
+  "volumes": [396, 943, 519]
+}
