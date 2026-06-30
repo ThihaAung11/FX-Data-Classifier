@@ -126,8 +126,9 @@ Ready-made example payloads in [`examples/`](examples/):
 
 | File | Tests | Result |
 |---|---|---|
-| `predict_normal.json` | normal 30-bar window | `200` → up |
-| `predict_with_timestamps.json` | valid 5-minute spacing | `200` → up |
+| `predict_up.json` | a window the model reads as up | `200` → `direction: up` |
+| `predict_down.json` | a window the model reads as down | `200` → `direction: down` |
+| `predict_with_timestamps.json` | valid 5-minute spacing | `200` |
 | `reject_10min_spacing.json` | 10-minute spacing | `422` (wrong interval) |
 | `reject_too_few_bars.json` | only 3 bars | `422` (need ≥ 21) |
 
